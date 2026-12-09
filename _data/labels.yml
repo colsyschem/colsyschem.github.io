@@ -1,0 +1,28 @@
+# Display labels used by the Publications and Projects pages.
+roles:
+  pi: Principal investigator
+  co_pi: Co-principal investigator
+  research_team: Research team
+  working_team: Working team
+  team_member: Team member
+  collaborator: Collaborator
+  student: Student
+  technician: Technician
+publication_types:
+  preprint: Preprint
+  book_chapter: Book chapter
+  conference_paper: Conference paper
+  thesis: Thesis
+  dataset: Dataset
+patent_status:
+  pending: Pending
+  granted: Granted
+  lapsed: Lapsed
+  withdrawn: Withdrawn
+  rejected: Rejected
+  unknown: ""
+project_status:
+  planned: Planned
+  active: Ongoing
+  completed: Completed
+  cancelled: Cancelled

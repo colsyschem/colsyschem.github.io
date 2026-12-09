@@ -1,0 +1,19 @@
+[
+  {
+    "city": "San Sebastian",
+    "contributions": [
+      {
+        "conference": "mira-2026",
+        "date": "2026-10-14",
+        "person": "marek-g",
+        "title": "Title",
+        "type": "talk"
+      }
+    ],
+    "country": "ES",
+    "end": "2026-10-16",
+    "id": "mira-2026",
+    "name": "MIRA",
+    "start": "2026-10-14"
+  }
+]

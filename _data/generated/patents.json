@@ -1,0 +1,45 @@
+[
+  {
+    "filing_date": "2021-07-05",
+    "grants": [],
+    "id": "zot-hvx2t5tt",
+    "inventors": [
+      "marek-g",
+      "maria-s"
+    ],
+    "numbers": [
+      "WO2022003201A1",
+      "PCTEP2021068470"
+    ],
+    "status": "granted",
+    "title": "Method for colorimetric detection of bacteria in food samples"
+  },
+  {
+    "grants": [],
+    "id": "zot-n3ne7r2t",
+    "inventors": [
+      "marek-g"
+    ],
+    "numbers": [
+      "EP3933046 (A1)",
+      "EP20200382599 20200703"
+    ],
+    "status": "granted",
+    "title": "Method for Colorimetric Detection of Bacteria in Food Samples"
+  },
+  {
+    "filing_date": "2021-06-09",
+    "grants": [],
+    "id": "zot-qiwlyhiy",
+    "inventors": [
+      "marek-g",
+      "maria-s"
+    ],
+    "numbers": [
+      "WO2021250135A1",
+      "PCTEP2021065536"
+    ],
+    "status": "granted",
+    "title": "Nanoparticle probes and their use in nucleic acid detection"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "acronym": "ALGO",
+    "end": "2029-08-31",
+    "grants": [
+      "pid2025-172468nb-i00"
+    ],
+    "id": "algo",
+    "partner_orgs": [],
+    "patents": [],
+    "publications": [],
+    "start": "2026-09-01",
+    "status": "active",
+    "summary": "Nanoparticles for catalysis and neuroscience.",
+    "team": [
+      {
+        "from": "2026-09-01",
+        "person": "ana-s",
+        "project": "algo",
+        "role": "research_team",
+        "to": null
+      },
+      {
+        "from": "2026-09-01",
+        "person": "luis-m",
+        "project": "algo",
+        "role": "working_team",
+        "to": "2028-12-31"
+      },
+      {
+        "from": "2026-09-01",
+        "person": "marek-g",
+        "project": "algo",
+        "role": "pi",
+        "to": null
+      },
+      {
+        "from": "2026-09-01",
+        "person": "thilina-k",
+        "project": "algo",
+        "role": "working_team",
+        "to": null
+      }
+    ],
+    "title": "INGENIERIA DE NANOPARTÍCULAS DIRIGIDA POR ALGORITMOS PARA APLICACIONES TERMOPLASMONICAS"
+  }
+]
