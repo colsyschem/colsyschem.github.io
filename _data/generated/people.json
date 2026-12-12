@@ -15,7 +15,7 @@
   },
   {
     "id": "aimar-l",
-    "name": "Aimar López Berruezo",
+    "name": "Aimar López-Berruezo",
     "projects": [
       "algo",
       "nanofab-t",
@@ -38,7 +38,7 @@
   {
     "alumni_note": "Max-Planck Institute",
     "id": "alba-j",
-    "name": "Alba Jumbo Nogales",
+    "name": "Alba Jumbo-Nogales",
     "orcid": "0000-0002-8556-2891",
     "projects": [
       "prest"
@@ -50,7 +50,7 @@
   },
   {
     "id": "ana-s",
-    "name": "Ana Sánchez Iglesias",
+    "name": "Ana Sánchez-Iglesias",
     "orcid": "0000-0003-1871-8742",
     "projects": [
       "algo",
@@ -75,7 +75,7 @@
   },
   {
     "id": "ane-e",
-    "name": "Ane Escobar Fernandez",
+    "name": "Ane Escobar",
     "orcid": "0000-0002-9765-9404",
     "projects": [
       "algo"
@@ -238,7 +238,7 @@
   {
     "alumni_note": "Currently  at Electroquímica de Hernani",
     "id": "maria-s",
-    "name": "Maria Sanroman Iglesias",
+    "name": "María Sanromán-Iglesias",
     "orcid": "0000-0003-0619-6879",
     "projects": [],
     "since": "2021-07-21",
