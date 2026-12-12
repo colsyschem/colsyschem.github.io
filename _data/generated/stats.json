@@ -1,7 +1,10 @@
 {
   "as_of": "2026-12-12",
-  "group": null,
+  "group": {
+    "active_members": 8,
+    "nationalities": 3
+  },
   "patents": 3,
-  "projects": 1,
+  "projects": 3,
   "publications": 126
 }

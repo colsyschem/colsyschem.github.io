@@ -1,9 +1,35 @@
 [
   {
-    "agency": "AEI",
+    "agency": "Basque Government",
+    "end": "2028-12-31",
+    "funder_id": "501100003086",
+    "id": "nanofab-d",
+    "programme": "IKUR–HPC&AI 2027–2028",
+    "projects": [
+      "nanofab-d"
+    ],
+    "reference": "HPCAI21",
+    "start": "2027-01-01"
+  },
+  {
+    "agency": "Agencia Estatal de Investigacion",
+    "end": "2028-02-28",
+    "funder_id": "501100011033",
+    "id": "pdc2025-166721-i00",
+    "programme": "Prueba de Concepto 2025",
+    "projects": [
+      "nanofab-t"
+    ],
+    "reference": "PDC2025-166721-I00",
+    "start": "2026-03-01"
+  },
+  {
+    "acknowledgement_text": "Proyecto PID2025-172468NB-I00 financiado por MICIU/AEI/10.13039/501100011033",
+    "agency": "Agencia Estatal de Investigacion",
     "end": "2029-08-31",
+    "funder_id": "501100011033",
     "id": "pid2025-172468nb-i00",
-    "programme": "Generación de Conocimiento",
+    "programme": "Proyectos de Generación de Conocimiento 2025 Investigación No Orientada B",
     "projects": [
       "algo"
     ],

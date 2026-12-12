@@ -6,18 +6,42 @@
       "pid2025-172468nb-i00"
     ],
     "id": "algo",
-    "partner_orgs": [],
+    "partner_orgs": [
+      "bio-g",
+      "ruder-b"
+    ],
     "patents": [],
     "publications": [],
     "start": "2026-09-01",
     "status": "active",
-    "summary": "Nanoparticles for catalysis and neuroscience.",
+    "summary": "The primary goal of the ALGO project is to develop an integrated self-driving workflow for fabricating advanced nanomaterials within a closed-loop experimentation framework. The research addresses key challenges in accelerating nanomaterial discovery by combining algorithm-driven computational design, autonomous synthesis, and performance evaluation under application-relevant conditions. The project targets two high-impact areas: pulsed plasmonic catalysis for cofactor molecule regeneration and neuronal photomodulation in vitro, both powered by the photothermal effect produced by programmed light interacting with precisely engineered anisotropic gold nanoparticles. These areas show how algorithm-driven approaches can unlock new functionalities and overcome the limitations of traditional human-centric experimentation.",
     "team": [
+      {
+        "from": "2026-09-01",
+        "person": "aadesh-n",
+        "project": "algo",
+        "role": "student",
+        "to": null
+      },
+      {
+        "from": "2026-09-01",
+        "person": "aimar-l",
+        "project": "algo",
+        "role": "working_team",
+        "to": null
+      },
       {
         "from": "2026-09-01",
         "person": "ana-s",
         "project": "algo",
         "role": "research_team",
+        "to": null
+      },
+      {
+        "from": "2026-09-01",
+        "person": "ane-e",
+        "project": "algo",
+        "role": "working_team",
         "to": null
       },
       {
@@ -42,6 +66,101 @@
         "to": null
       }
     ],
-    "title": "INGENIERIA DE NANOPARTÍCULAS DIRIGIDA POR ALGORITMOS PARA APLICACIONES TERMOPLASMONICAS"
+    "title": "ALGOrithm-driven Nanoparticle Engineering for Thermoplasmonic Applications"
+  },
+  {
+    "acronym": "NanoFAB-design",
+    "end": "2028-12-31",
+    "grants": [
+      "nanofab-d"
+    ],
+    "id": "nanofab-d",
+    "partner_orgs": [
+      "bcam",
+      "ehu",
+      "nanogune"
+    ],
+    "patents": [],
+    "publications": [],
+    "start": "2027-01-01",
+    "status": "planned",
+    "summary": "The present project aims to address the remaining gap in the design of device-scale\nnanomaterials, which depends on the intuition of experienced researchers. We will develop an online tool for the inverse design of plasmonic chips assembled from nanoparticle building blocks for biosensors that use surface-enhanced Raman spectroscopy (SERS) to detect biomarkers in whole-blood samples.",
+    "team": [
+      {
+        "from": "2027-01-01",
+        "person": "luis-m",
+        "project": "nanofab-d",
+        "role": "working_team",
+        "to": null
+      },
+      {
+        "from": "2027-01-01",
+        "person": "marek-g",
+        "project": "nanofab-d",
+        "role": "pi",
+        "to": null
+      }
+    ],
+    "title": "Nanomaterials Fabrication: web-based platform for inverse design of SERS-based biosensors"
+  },
+  {
+    "acronym": "NanoFAB-tech",
+    "end": "2028-02-28",
+    "grants": [
+      "pdc2025-166721-i00"
+    ],
+    "id": "nanofab-t",
+    "partner_orgs": [],
+    "patents": [],
+    "publications": [],
+    "start": "2026-03-01",
+    "status": "active",
+    "summary": "The NanoFab project addresses a critical gap in nanoparticles-based nanotechnogies: the poor batch-to-batch consistency and limited scalability of methods for metallic nanoparticles of anisotropic shape of relevance in health, catalysis, deep-tech photonics devices and computation. The central aim of the NanoFAB Technology is to establish an AI-aided self-driven platform for the synthesis of metallic nanocrystals with enhanced plasmonic performance.\nhe NanoFab Technology will accelerate development cycles by drastically reducing the time from initial concept to validated material, enhance reproducibility and scalability through standardised protocols and minimised human error, and generate high-quality experimental data to train predictive models.",
+    "team": [
+      {
+        "from": "2026-03-01",
+        "person": "aadesh-n",
+        "project": "nanofab-t",
+        "role": "student",
+        "to": null
+      },
+      {
+        "from": "2026-03-01",
+        "person": "aimar-l",
+        "project": "nanofab-t",
+        "role": "working_team",
+        "to": null
+      },
+      {
+        "from": "2026-03-01",
+        "person": "ana-s",
+        "project": "nanofab-t",
+        "role": "working_team",
+        "to": null
+      },
+      {
+        "from": "2026-03-01",
+        "person": "luis-m",
+        "project": "nanofab-t",
+        "role": "working_team",
+        "to": null
+      },
+      {
+        "from": "2026-03-01",
+        "person": "marek-g",
+        "project": "nanofab-t",
+        "role": "pi",
+        "to": null
+      },
+      {
+        "from": "2026-07-01",
+        "person": "thilina-k",
+        "project": "nanofab-t",
+        "role": "working_team",
+        "to": null
+      }
+    ],
+    "title": "Self-driving laboratory for NANOmaterials FABrication",
+    "url": "https://nanofab-analytics.es/"
   }
 ]
