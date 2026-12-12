@@ -1,4 +1,40 @@
 {
-  "edges": [],
-  "nodes": []
+  "edges": [
+    {
+      "projects": [
+        "nanofab-d"
+      ],
+      "source": "bcam",
+      "target": "ehu"
+    },
+    {
+      "projects": [
+        "nanofab-d"
+      ],
+      "source": "bcam",
+      "target": "nanogune"
+    },
+    {
+      "projects": [
+        "algo"
+      ],
+      "source": "bio-g",
+      "target": "ruder-b"
+    },
+    {
+      "projects": [
+        "nanofab-d"
+      ],
+      "source": "ehu",
+      "target": "nanogune"
+    }
+  ],
+  "nodes": [
+    "bcam",
+    "bio-g",
+    "ehu",
+    "nanogune",
+    "ruder-b",
+    "wut"
+  ]
 }

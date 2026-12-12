@@ -2,189 +2,303 @@
   {
     "id": "aadesh-n",
     "name": "Aadesh Mohan Naik",
-    "projects": [],
-    "since": "2026-01-01",
+    "orcid": "0009-0007-5722-8259",
+    "projects": [
+      "algo",
+      "nanofab-t",
+      "prest"
+    ],
+    "since": "2024-04-01",
     "stage": "phd_candidate",
-    "status": "current"
+    "status": "current",
+    "title": "PIF2023"
   },
   {
     "id": "aimar-l",
-    "name": "Aimar López",
-    "projects": [],
-    "since": "2026-01-01",
-    "stage": "undergrad",
+    "name": "Aimar López Berruezo",
+    "projects": [
+      "algo",
+      "nanofab-t",
+      "prest"
+    ],
+    "since": "2026-07-12",
+    "stage": "master",
     "status": "current"
   },
   {
-    "alumni_note": "TFM, UPV/EHU - Donostia",
+    "alumni_note": "PhD at EHU",
     "id": "aimar-m",
     "name": "Aimar Marauri",
     "projects": [],
-    "status": "past"
+    "since": "2021-03-01",
+    "stage": "master",
+    "status": "past",
+    "until": "2021-08-12"
   },
   {
-    "alumni_note": "PhD, UPV/EHU - Currently at Max-Planck Institute",
+    "alumni_note": "Max-Planck Institute",
     "id": "alba-j",
     "name": "Alba Jumbo Nogales",
-    "projects": [],
-    "status": "past"
+    "orcid": "0000-0002-8556-2891",
+    "projects": [
+      "prest"
+    ],
+    "since": "2020-10-14",
+    "stage": "phd_candidate",
+    "status": "past",
+    "until": "2024-03-29"
   },
   {
     "id": "ana-s",
     "name": "Ana Sánchez Iglesias",
     "orcid": "0000-0003-1871-8742",
     "projects": [
-      "algo"
+      "algo",
+      "nanofab-t",
+      "prest"
     ],
     "since": "2023-05-01",
     "stage": "technologist",
-    "status": "current",
-    "title": "Research Assistant"
+    "status": "current"
+  },
+  {
+    "id": "ander-e",
+    "name": "Ander Enciso Peluaga",
+    "projects": [
+      "algo",
+      "nanofab-t",
+      "prest"
+    ],
+    "since": "2026-05-11",
+    "stage": "visiting",
+    "status": "current"
   },
   {
     "id": "ane-e",
     "name": "Ane Escobar Fernandez",
-    "projects": [],
-    "since": "2026-01-01",
+    "orcid": "0000-0002-9765-9404",
+    "projects": [
+      "algo"
+    ],
+    "since": "2026-12-01",
     "stage": "postdoc",
     "status": "current",
-    "title": "Gipuzkoa Fellow"
+    "title": "Ramon y Cajal Fellow"
   },
   {
-    "alumni_note": "Juan de la Cierva Fellow, Currently at U. Fribourg",
+    "alumni_note": "Currently Assistant Professor at Birla Institute of Technology & Science Pilani",
     "id": "anish-r",
     "name": "Anish Rao",
-    "projects": [],
-    "status": "past"
+    "orcid": "0000-0001-6083-5622",
+    "projects": [
+      "prest"
+    ],
+    "since": "2022-12-12",
+    "stage": "postdoc",
+    "status": "past",
+    "title": "Juan de la Cierva",
+    "until": "2025-01-12"
   },
   {
     "alumni_note": "Zubiri Monteo",
     "id": "artem-k",
     "name": "Artem Kulytskyy",
-    "projects": [],
-    "status": "past"
+    "projects": [
+      "prest"
+    ],
+    "since": "2025-05-12",
+    "stage": "visiting",
+    "status": "past",
+    "title": "FP",
+    "until": "2025-06-02"
   },
   {
     "alumni_note": "CEIT - Donostia",
     "id": "elisa-e",
     "name": "Elisa Erice",
     "projects": [],
-    "status": "past"
+    "since": "2022-11-02",
+    "stage": "visiting",
+    "status": "past",
+    "until": "2022-12-30"
   },
   {
     "alumni_note": "TFM, UPV/EHU - Donostia",
     "id": "emilie-d",
     "name": "Emilie Dupont",
     "projects": [],
-    "status": "past"
+    "since": "2019-10-19",
+    "stage": "master",
+    "status": "past",
+    "until": "2020-10-07"
   },
   {
     "alumni_note": "TFM, UPV/EHU - Donostia",
     "id": "gaizka-o",
     "name": "Gaizka Otegi Lopez",
     "projects": [],
-    "status": "past"
+    "since": "2023-05-01",
+    "stage": "master",
+    "status": "past",
+    "until": "2023-09-13"
   },
   {
-    "alumni_note": "PhD, UPV/EHU - Currently at Orion",
+    "id": "imanol-a",
+    "name": "Imanol Artetxe",
+    "projects": [
+      "algo",
+      "nanofab-t",
+      "prest"
+    ],
+    "since": "2026-03-06",
+    "stage": "visiting",
+    "status": "current"
+  },
+  {
+    "alumni_note": "Currently at Orion",
     "id": "joscha-k",
     "name": "Joscha Kruse",
+    "orcid": "0000-0001-9123-2437",
     "projects": [],
-    "status": "past"
+    "since": "2018-04-01",
+    "stage": "phd_candidate",
+    "status": "past",
+    "until": "2022-06-06"
   },
   {
-    "alumni_note": "TFG, UPV/EHU - Donostia",
+    "alumni_note": "Currently at CAF",
     "id": "joseba-s",
     "name": "Joseba Solozabal",
     "projects": [],
-    "status": "past"
+    "since": "2021-07-15",
+    "stage": "undergrad",
+    "status": "past",
+    "until": "2021-09-30"
   },
   {
     "alumni_note": "TFG and TFM, UPV/EHU - Donostia",
     "id": "judit-c",
     "name": "Judit Cizaurre",
     "projects": [],
-    "status": "past"
+    "since": "2020-02-01",
+    "stage": "master",
+    "status": "past",
+    "until": "2020-10-07"
   },
   {
     "alumni_note": "TFM, UPV/EHU - Donostia",
     "id": "june-a",
     "name": "June Aquirre",
     "projects": [],
-    "status": "past"
+    "since": "2021-05-01",
+    "stage": "undergrad",
+    "status": "past",
+    "until": "2021-09-13"
   },
   {
     "id": "luis-m",
     "name": "José Luis Montaño-Priede",
     "orcid": "0000-0001-9613-8917",
     "projects": [
-      "algo"
+      "algo",
+      "nanofab-d",
+      "nanofab-t",
+      "prest"
     ],
     "since": "2023-06-01",
     "stage": "postdoc",
-    "status": "current",
-    "title": "IKUR Postdoctoral Researcher"
+    "status": "current"
   },
   {
     "alumni_note": "Wroclaw University of Technology and Science",
     "id": "marek-c",
     "name": "Marek Czyszczon",
+    "orcid": "0009-0001-1473-2355",
     "projects": [],
-    "status": "past"
+    "since": "2024-07-01",
+    "stage": "visiting",
+    "status": "past",
+    "until": "2024-09-30"
   },
   {
     "id": "marek-g",
     "name": "Marek Grzelczak",
     "orcid": "0000-0002-3458-8450",
     "projects": [
-      "algo"
+      "algo",
+      "nanofab-d",
+      "nanofab-t",
+      "prest"
     ],
-    "since": "2020-03-14",
+    "since": "2017-09-01",
     "stage": "pi",
     "status": "current",
     "title": "Head of group"
   },
   {
-    "alumni_note": "Postdoctoral Researcher, MPC, Currently FoodBioTech",
+    "alumni_note": "Currently  at Electroquímica de Hernani",
     "id": "maria-s",
     "name": "Maria Sanroman Iglesias",
+    "orcid": "0000-0003-0619-6879",
     "projects": [],
-    "status": "past"
+    "since": "2021-07-21",
+    "stage": "postdoc",
+    "status": "past",
+    "until": "2023-03-31"
   },
   {
     "alumni_note": "PhD, University of Warsaw",
     "id": "natalia-k",
     "name": "Natalia Koltus",
     "projects": [],
-    "status": "past"
+    "since": "2019-07-01",
+    "stage": "visiting",
+    "status": "past",
+    "until": "2019-07-25"
   },
   {
-    "alumni_note": "PhD, Wroclaw University of Technology and Science",
+    "alumni_note": "Wroclaw University of Technology and Science",
     "id": "nina-t",
     "name": "Nina Tarnowicz-Staniak",
-    "projects": [],
-    "status": "past"
+    "orcid": "0000-0003-4939-7267",
+    "projects": [
+      "prest"
+    ],
+    "since": "2021-07-01",
+    "stage": "phd_candidate",
+    "status": "past",
+    "until": "2021-12-06"
   },
   {
     "alumni_note": "TFG, UPV/EHU - Donostia",
     "id": "pedro-l",
     "name": "Pedro Liz",
+    "orcid": "0000-0002-1362-3317",
     "projects": [],
-    "status": "past"
+    "since": "2018-09-24",
+    "stage": "undergrad",
+    "status": "past",
+    "until": "2019-08-30"
   },
   {
     "alumni_note": "PhD, UPV/EHU/CIC nanoGUNE",
     "id": "stefan-m",
     "name": "Stefan Merkens",
+    "orcid": "0000-0001-5635-8659",
     "projects": [],
-    "status": "past"
+    "since": "2020-01-01",
+    "stage": "phd_candidate",
+    "status": "past",
+    "until": "2023-11-04"
   },
   {
     "id": "thilina-k",
     "name": "Thilina Rajeendre Katugampalage",
     "orcid": "0000-0002-2414-213X",
     "projects": [
-      "algo"
+      "algo",
+      "nanofab-t",
+      "prest"
     ],
     "since": "2026-07-15",
     "stage": "postdoc",
@@ -195,14 +309,21 @@
     "id": "xabier-b",
     "name": "Xabier Belauzaran Sanz",
     "projects": [],
-    "status": "past"
+    "since": "2021-07-01",
+    "stage": "master",
+    "status": "past",
+    "until": "2022-08-10"
   },
   {
     "id": "zuzanna-l",
     "name": "Zuzanna Lawera",
-    "projects": [],
-    "since": "2026-01-01",
+    "orcid": "0000-0003-4571-8457",
+    "projects": [
+      "prest"
+    ],
+    "since": "2021-10-01",
     "stage": "phd_candidate",
-    "status": "current"
+    "status": "past",
+    "until": "2025-11-30"
   }
 ]
