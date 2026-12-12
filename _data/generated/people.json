@@ -30,10 +30,10 @@
     "id": "aimar-m",
     "name": "Aimar Marauri",
     "projects": [],
-    "since": "2021-11-01",
+    "since": "2021-03-01",
     "stage": "master",
     "status": "past",
-    "until": "2022-08-12"
+    "until": "2021-08-12"
   },
   {
     "alumni_note": "Max-Planck Institute",
@@ -117,21 +117,30 @@
     "id": "elisa-e",
     "name": "Elisa Erice",
     "projects": [],
-    "status": "past"
+    "since": "2022-11-02",
+    "stage": "visiting",
+    "status": "past",
+    "until": "2022-12-30"
   },
   {
     "alumni_note": "TFM, UPV/EHU - Donostia",
     "id": "emilie-d",
     "name": "Emilie Dupont",
     "projects": [],
-    "status": "past"
+    "since": "2019-10-19",
+    "stage": "master",
+    "status": "past",
+    "until": "2020-10-07"
   },
   {
     "alumni_note": "TFM, UPV/EHU - Donostia",
     "id": "gaizka-o",
     "name": "Gaizka Otegi Lopez",
     "projects": [],
-    "status": "past"
+    "since": "2023-05-01",
+    "stage": "master",
+    "status": "past",
+    "until": "2023-09-13"
   },
   {
     "id": "imanol-a",
@@ -151,28 +160,40 @@
     "name": "Joscha Kruse",
     "orcid": "0000-0001-9123-2437",
     "projects": [],
-    "status": "past"
+    "since": "2018-04-01",
+    "stage": "phd_candidate",
+    "status": "past",
+    "until": "2022-06-06"
   },
   {
     "alumni_note": "Currently at CAF",
     "id": "joseba-s",
     "name": "Joseba Solozabal",
     "projects": [],
-    "status": "past"
+    "since": "2021-07-15",
+    "stage": "undergrad",
+    "status": "past",
+    "until": "2021-09-30"
   },
   {
     "alumni_note": "TFG and TFM, UPV/EHU - Donostia",
     "id": "judit-c",
     "name": "Judit Cizaurre",
     "projects": [],
-    "status": "past"
+    "since": "2020-02-01",
+    "stage": "master",
+    "status": "past",
+    "until": "2020-10-07"
   },
   {
     "alumni_note": "TFM, UPV/EHU - Donostia",
     "id": "june-a",
     "name": "June Aquirre",
     "projects": [],
-    "status": "past"
+    "since": "2021-05-01",
+    "stage": "undergrad",
+    "status": "past",
+    "until": "2021-09-13"
   },
   {
     "id": "luis-m",
@@ -230,7 +251,10 @@
     "id": "natalia-k",
     "name": "Natalia Koltus",
     "projects": [],
-    "status": "past"
+    "since": "2019-07-01",
+    "stage": "visiting",
+    "status": "past",
+    "until": "2019-07-25"
   },
   {
     "alumni_note": "Wroclaw University of Technology and Science",
@@ -291,7 +315,6 @@
     "until": "2022-08-10"
   },
   {
-    "alumni_note": "https://www.linkedin.com/in/zuzanna-lawera/",
     "id": "zuzanna-l",
     "name": "Zuzanna Lawera",
     "orcid": "0000-0003-4571-8457",
