@@ -5,7 +5,8 @@
     "orcid": "0009-0007-5722-8259",
     "projects": [
       "algo",
-      "nanofab-t"
+      "nanofab-t",
+      "prest"
     ],
     "since": "2024-04-01",
     "stage": "phd_candidate",
@@ -17,10 +18,11 @@
     "name": "Aimar López Berruezo",
     "projects": [
       "algo",
-      "nanofab-t"
+      "nanofab-t",
+      "prest"
     ],
-    "since": "2025-11-11",
-    "stage": "undergrad",
+    "since": "2026-07-12",
+    "stage": "master",
     "status": "current"
   },
   {
@@ -37,8 +39,14 @@
     "alumni_note": "Max-Planck Institute",
     "id": "alba-j",
     "name": "Alba Jumbo Nogales",
-    "projects": [],
-    "status": "past"
+    "orcid": "0000-0002-8556-2891",
+    "projects": [
+      "prest"
+    ],
+    "since": "2020-10-14",
+    "stage": "phd_candidate",
+    "status": "past",
+    "until": "2024-03-29"
   },
   {
     "id": "ana-s",
@@ -46,10 +54,23 @@
     "orcid": "0000-0003-1871-8742",
     "projects": [
       "algo",
-      "nanofab-t"
+      "nanofab-t",
+      "prest"
     ],
     "since": "2023-05-01",
     "stage": "technologist",
+    "status": "current"
+  },
+  {
+    "id": "ander-e",
+    "name": "Ander Enciso Peluaga",
+    "projects": [
+      "algo",
+      "nanofab-t",
+      "prest"
+    ],
+    "since": "2026-05-11",
+    "stage": "visiting",
     "status": "current"
   },
   {
@@ -69,7 +90,9 @@
     "id": "anish-r",
     "name": "Anish Rao",
     "orcid": "0000-0001-6083-5622",
-    "projects": [],
+    "projects": [
+      "prest"
+    ],
     "since": "2022-12-12",
     "stage": "postdoc",
     "status": "past",
@@ -80,8 +103,14 @@
     "alumni_note": "Zubiri Monteo",
     "id": "artem-k",
     "name": "Artem Kulytskyy",
-    "projects": [],
-    "status": "past"
+    "projects": [
+      "prest"
+    ],
+    "since": "2025-05-12",
+    "stage": "visiting",
+    "status": "past",
+    "title": "FP",
+    "until": "2025-06-02"
   },
   {
     "alumni_note": "CEIT - Donostia",
@@ -103,6 +132,18 @@
     "name": "Gaizka Otegi Lopez",
     "projects": [],
     "status": "past"
+  },
+  {
+    "id": "imanol-a",
+    "name": "Imanol Artetxe",
+    "projects": [
+      "algo",
+      "nanofab-t",
+      "prest"
+    ],
+    "since": "2026-03-06",
+    "stage": "visiting",
+    "status": "current"
   },
   {
     "alumni_note": "Currently at Orion",
@@ -140,7 +181,8 @@
     "projects": [
       "algo",
       "nanofab-d",
-      "nanofab-t"
+      "nanofab-t",
+      "prest"
     ],
     "since": "2023-06-01",
     "stage": "postdoc",
@@ -152,7 +194,10 @@
     "name": "Marek Czyszczon",
     "orcid": "0009-0001-1473-2355",
     "projects": [],
-    "status": "past"
+    "since": "2024-07-01",
+    "stage": "visiting",
+    "status": "past",
+    "until": "2024-09-30"
   },
   {
     "id": "marek-g",
@@ -161,9 +206,10 @@
     "projects": [
       "algo",
       "nanofab-d",
-      "nanofab-t"
+      "nanofab-t",
+      "prest"
     ],
-    "since": "2020-03-14",
+    "since": "2017-09-01",
     "stage": "pi",
     "status": "current",
     "title": "Head of group"
@@ -191,8 +237,13 @@
     "id": "nina-t",
     "name": "Nina Tarnowicz-Staniak",
     "orcid": "0000-0003-4939-7267",
-    "projects": [],
-    "status": "past"
+    "projects": [
+      "prest"
+    ],
+    "since": "2021-07-01",
+    "stage": "phd_candidate",
+    "status": "past",
+    "until": "2021-12-06"
   },
   {
     "alumni_note": "TFG, UPV/EHU - Donostia",
@@ -211,7 +262,10 @@
     "name": "Stefan Merkens",
     "orcid": "0000-0001-5635-8659",
     "projects": [],
-    "status": "past"
+    "since": "2020-01-01",
+    "stage": "phd_candidate",
+    "status": "past",
+    "until": "2023-11-04"
   },
   {
     "id": "thilina-k",
@@ -219,7 +273,8 @@
     "orcid": "0000-0002-2414-213X",
     "projects": [
       "algo",
-      "nanofab-t"
+      "nanofab-t",
+      "prest"
     ],
     "since": "2026-07-15",
     "stage": "postdoc",
@@ -240,7 +295,9 @@
     "id": "zuzanna-l",
     "name": "Zuzanna Lawera",
     "orcid": "0000-0003-4571-8457",
-    "projects": [],
+    "projects": [
+      "prest"
+    ],
     "since": "2021-10-01",
     "stage": "phd_candidate",
     "status": "past",

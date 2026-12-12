@@ -39,7 +39,21 @@
       },
       {
         "from": "2026-09-01",
+        "person": "ander-e",
+        "project": "algo",
+        "role": "working_team",
+        "to": null
+      },
+      {
+        "from": "2026-09-01",
         "person": "ane-e",
+        "project": "algo",
+        "role": "working_team",
+        "to": null
+      },
+      {
+        "from": "2026-09-01",
+        "person": "imanol-a",
         "project": "algo",
         "role": "working_team",
         "to": null
@@ -140,6 +154,13 @@
       },
       {
         "from": "2026-03-01",
+        "person": "ander-e",
+        "project": "nanofab-t",
+        "role": "working_team",
+        "to": null
+      },
+      {
+        "from": "2026-03-01",
         "person": "luis-m",
         "project": "nanofab-t",
         "role": "working_team",
@@ -153,6 +174,13 @@
         "to": null
       },
       {
+        "from": "2026-03-06",
+        "person": "imanol-a",
+        "project": "nanofab-t",
+        "role": "working_team",
+        "to": null
+      },
+      {
         "from": "2026-07-01",
         "person": "thilina-k",
         "project": "nanofab-t",
@@ -162,5 +190,115 @@
     ],
     "title": "Self-driving laboratory for NANOmaterials FABrication",
     "url": "https://nanofab-analytics.es/"
+  },
+  {
+    "acronym": "PREST",
+    "end": "2026-08-31",
+    "grants": [
+      "pid2022-141017ob-i00"
+    ],
+    "id": "prest",
+    "partner_orgs": [
+      "wut"
+    ],
+    "patents": [],
+    "publications": [],
+    "start": "2023-09-01",
+    "status": "completed",
+    "summary": "The PREST project aims at developing pulsed plasmonic catalysis under flow conditions to power chemical transformation. We propose to take advantage of currently available disruptive tools such as artificial intelligence and data science to go beyond the current state-of-the- art of plasmonic catalysis. The combination of new plasmonic constructs and artificial intelligence will not only accelerate the transition of new materials from the laboratory setting to the real-world application but will also contribute to the implementation of novel tools in the whole workflow in nanochemistry laboratory.",
+    "team": [
+      {
+        "from": "2023-09-01",
+        "person": "alba-j",
+        "project": "prest",
+        "role": "student",
+        "to": "2024-10-15"
+      },
+      {
+        "from": "2023-09-01",
+        "person": "ana-s",
+        "project": "prest",
+        "role": "working_team",
+        "to": "2026-08-31"
+      },
+      {
+        "from": "2023-09-01",
+        "person": "anish-r",
+        "project": "prest",
+        "role": "working_team",
+        "to": "2025-01-12"
+      },
+      {
+        "from": "2023-09-01",
+        "person": "luis-m",
+        "project": "prest",
+        "role": "working_team",
+        "to": "2026-08-31"
+      },
+      {
+        "from": "2023-09-01",
+        "person": "marek-g",
+        "project": "prest",
+        "role": "pi",
+        "to": "2026-08-31"
+      },
+      {
+        "from": "2023-09-01",
+        "person": "nina-t",
+        "project": "prest",
+        "role": "working_team",
+        "to": "2024-11-28"
+      },
+      {
+        "from": "2023-09-01",
+        "person": "zuzanna-l",
+        "project": "prest",
+        "role": "student",
+        "to": "2025-11-30"
+      },
+      {
+        "from": "2024-04-01",
+        "person": "aadesh-n",
+        "project": "prest",
+        "role": "student",
+        "to": "2026-08-31"
+      },
+      {
+        "from": "2025-05-12",
+        "person": "artem-k",
+        "project": "prest",
+        "role": "working_team",
+        "to": "2025-06-02"
+      },
+      {
+        "from": "2025-11-11",
+        "person": "aimar-l",
+        "project": "prest",
+        "role": "working_team",
+        "to": "2026-08-31"
+      },
+      {
+        "from": "2026-03-06",
+        "person": "imanol-a",
+        "project": "prest",
+        "role": "working_team",
+        "to": "2026-08-31"
+      },
+      {
+        "from": "2026-05-11",
+        "person": "ander-e",
+        "project": "prest",
+        "role": "working_team",
+        "to": "2026-08-31"
+      },
+      {
+        "from": "2026-07-15",
+        "person": "thilina-k",
+        "project": "prest",
+        "role": "working_team",
+        "to": "2026-08-31"
+      }
+    ],
+    "title": "Data-driven Approach for Accelerating Pulsed Plasmonic Catalysis"
   }
 ]

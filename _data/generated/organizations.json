@@ -33,5 +33,12 @@
     "name": "Ruder Boscovic Institute",
     "ror": "pending",
     "type": "research_center"
+  },
+  {
+    "country": "PL",
+    "id": "wut",
+    "name": "Wroclaw University of Science and Technology",
+    "ror": "https://ror.org/008fyn775",
+    "type": "university"
   }
 ]
