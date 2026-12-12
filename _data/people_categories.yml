@@ -1,0 +1,16 @@
+# Headings of the People page, in order, and which stages (from colsyschem-data appointments) go under each.
+# Edit the headings freely; the stage names must match schema/common.schema.json in colsyschem-data.
+- heading: Research Staff
+  stages: [pi, staff_scientist]
+- heading: Research Fellows
+  stages: [postdoc]
+- heading: Research Assistants
+  stages: [technologist, technician]
+- heading: PhD students
+  stages: [phd_candidate]
+- heading: Master students (TFM)
+  stages: [master]
+- heading: TFG students
+  stages: [undergrad]
+- heading: Visiting researchers
+  stages: [visiting]

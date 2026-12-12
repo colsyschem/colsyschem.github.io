@@ -1,6 +1,45 @@
 ---
-title: publications
+title: Publications
+layout: page
 
 ---
+{% comment %}
+  Generated from the ColSysChem Zotero collection through colsyschem-data
+  (_data/generated/publications.json and patents.json). Do not edit entries here: add them in Zotero.
+  Group members are shown in bold.
+{% endcomment %}
+{% assign pubs = site.data.generated.publications %}
+{% assign pats = site.data.generated.patents %}
+<h1>Publications</h1>
 
-<script src="https://bibbase.org/show?bib=https%3A%2F%2Fapi.zotero.org%2Fusers%2F33933%2Fcollections%2FBMJCLF7K%2Fitems%3Fkey%3DXGvrmtprTSmGdlJmsgYVzb09%26format%3Dbibtex%26limit%3D100&jsonp=1"></script>
+<p class="pub-summary">{{ pubs.size }} publications{% if pats.size > 0 %} · {{ pats.size }} patents{% endif %}. Names of group members in bold.</p>
+
+{% if pats.size > 0 %}<p><a href="#patents">Jump to patents</a></p>{% endif %}
+
+{% assign years = pubs | group_by: "year" | sort: "name" | reverse %}
+{% for y in years %}
+<h2 id="y{{ y.name }}">{{ y.name }}</h2>
+<ol class="publications" reversed>
+{% assign items = y.items | sort: "title" %}
+{% for p in items %}
+  <li class="publication">
+    <span class="authors">{% for a in p.authors_display %}{% if p.member_positions contains forloop.index %}<strong>{{ a }}</strong>{% else %}{{ a }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}.</span>
+    <span class="title">{% if p.doi %}<a href="https://doi.org/{{ p.doi }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}.</span>
+    {% if p.venue %}<em>{{ p.venue }}</em>{% endif %} {{ p.year }}{% assign t = site.data.labels.publication_types[p.type] %}{% if t %} · {{ t }}{% endif %}{% if p.doi %} · <a href="https://doi.org/{{ p.doi }}">doi:{{ p.doi }}</a>{% endif %}
+  </li>
+{% endfor %}
+</ol>
+{% endfor %}
+
+{% if pats.size > 0 %}
+<h2 id="patents">Patents</h2>
+<ul class="patents">
+{% assign plist = pats | sort: "title" %}
+{% for p in plist %}
+  <li class="patent">
+    <span class="title">{{ p.title }}</span>{% if p.numbers %} · {{ p.numbers | join: ", " }}{% endif %}{% if p.filing_date %} · filed {{ p.filing_date }}{% endif %}{% assign s = site.data.labels.patent_status[p.status] %}{% if s and s != "" %} · {{ s }}{% endif %}{% if p.inventors.size > 0 %}<br>
+    Inventors from the group: {% for i in p.inventors %}{% assign who = site.data.generated.people | where: "id", i | first %}{{ who.name | default: i }}{% unless forloop.last %}, {% endunless %}{% endfor %}{% endif %}
+  </li>
+{% endfor %}
+</ul>
+{% endif %}
