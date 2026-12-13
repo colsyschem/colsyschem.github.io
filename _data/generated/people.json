@@ -30,11 +30,13 @@
     "alumni_note": "PhD at EHU",
     "id": "aimar-m",
     "name": "Aimar Marauri",
-    "projects": [],
+    "projects": [
+      "quath"
+    ],
     "since": "2021-03-01",
     "stage": "master",
     "status": "past",
-    "until": "2021-08-12"
+    "until": "2022-09-30"
   },
   {
     "alumni_note": "Max-Planck Institute",
@@ -42,7 +44,8 @@
     "name": "Alba Jumbo-Nogales",
     "orcid": "0000-0002-8556-2891",
     "projects": [
-      "prest"
+      "prest",
+      "quath"
     ],
     "since": "2020-10-14",
     "stage": "phd_candidate",
@@ -94,7 +97,8 @@
     "name": "Anish Rao",
     "orcid": "0000-0001-6083-5622",
     "projects": [
-      "prest"
+      "prest",
+      "quath"
     ],
     "since": "2022-12-12",
     "stage": "postdoc",
@@ -129,7 +133,9 @@
     "alumni_note": "TFM",
     "id": "emilie-d",
     "name": "Emilie Dupont",
-    "projects": [],
+    "projects": [
+      "quath"
+    ],
     "since": "2019-10-19",
     "stage": "master",
     "status": "past",
@@ -163,7 +169,9 @@
     "id": "joscha-k",
     "name": "Joscha Kruse",
     "orcid": "0000-0001-9123-2437",
-    "projects": [],
+    "projects": [
+      "quath"
+    ],
     "since": "2018-04-01",
     "stage": "phd_candidate",
     "status": "past",
@@ -183,7 +191,9 @@
     "alumni_note": "TFG and TFM, UPV/EHU - Donostia",
     "id": "judit-c",
     "name": "Judit Cizaurre",
-    "projects": [],
+    "projects": [
+      "quath"
+    ],
     "since": "2020-02-01",
     "stage": "master",
     "status": "past",
@@ -233,7 +243,8 @@
       "algo",
       "nanofab-d",
       "nanofab-t",
-      "prest"
+      "prest",
+      "quath"
     ],
     "since": "2017-09-01",
     "stage": "pi",
@@ -245,7 +256,9 @@
     "id": "maria-s",
     "name": "María Sanromán-Iglesias",
     "orcid": "0000-0003-0619-6879",
-    "projects": [],
+    "projects": [
+      "quath"
+    ],
     "since": "2021-07-21",
     "stage": "postdoc",
     "status": "past",
@@ -278,7 +291,8 @@
     "name": "Nina Tarnowicz-Staniak",
     "orcid": "0000-0003-4939-7267",
     "projects": [
-      "prest"
+      "prest",
+      "quath"
     ],
     "since": "2021-07-01",
     "stage": "phd_candidate",
@@ -332,10 +346,12 @@
     "status": "current"
   },
   {
-    "alumni_note": "TFG, UPV/EHU - Donostia",
+    "alumni_note": "TFG",
     "id": "xabier-b",
     "name": "Xabier Belauzaran Sanz",
-    "projects": [],
+    "projects": [
+      "quath"
+    ],
     "since": "2021-07-01",
     "stage": "master",
     "status": "past",
@@ -347,7 +363,8 @@
     "name": "Zuzanna Lawera",
     "orcid": "0000-0003-4571-8457",
     "projects": [
-      "prest"
+      "prest",
+      "quath"
     ],
     "since": "2021-10-01",
     "stage": "phd_candidate",

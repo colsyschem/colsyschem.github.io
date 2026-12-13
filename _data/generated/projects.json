@@ -307,5 +307,101 @@
       }
     ],
     "title": "Data-driven Approach for Accelerating Pulsed Plasmonic Catalysis"
+  },
+  {
+    "acronym": "QUATH",
+    "end": "2023-05-31",
+    "grants": [
+      "pid2019-111772rb-i00"
+    ],
+    "id": "quath",
+    "partner_orgs": [
+      "wut"
+    ],
+    "patents": [],
+    "publications": [],
+    "start": "2020-06-01",
+    "status": "completed",
+    "summary": "The proposed research focused on the qualitative disentanglement and control over the hot carriers and thermal contribution in plasmonic catalysis using state of-the-art colloidal anisotropic nanoparticles and conjugated polymers as universal molecular interface.",
+    "team": [
+      {
+        "from": "2020-06-01",
+        "person": "marek-g",
+        "project": "quath",
+        "role": "pi",
+        "to": "2023-05-31"
+      },
+      {
+        "from": "2020-07-01",
+        "person": "emilie-d",
+        "project": "quath",
+        "role": "student",
+        "to": "2020-10-07"
+      },
+      {
+        "from": "2020-07-01",
+        "person": "joscha-k",
+        "project": "quath",
+        "role": "student",
+        "to": "2022-07-15"
+      },
+      {
+        "from": "2020-07-01",
+        "person": "judit-c",
+        "project": "quath",
+        "role": "student",
+        "to": "2020-10-29"
+      },
+      {
+        "from": "2020-07-01",
+        "person": "maria-s",
+        "project": "quath",
+        "role": "working_team",
+        "to": "2023-04-07"
+      },
+      {
+        "from": "2020-07-01",
+        "person": "nina-t",
+        "project": "quath",
+        "role": "working_team",
+        "to": "2023-05-31"
+      },
+      {
+        "from": "2020-11-01",
+        "person": "aimar-m",
+        "project": "quath",
+        "role": "working_team",
+        "to": "2022-09-13"
+      },
+      {
+        "from": "2020-11-01",
+        "person": "alba-j",
+        "project": "quath",
+        "role": "student",
+        "to": "2023-05-31"
+      },
+      {
+        "from": "2020-11-01",
+        "person": "xabier-b",
+        "project": "quath",
+        "role": "student",
+        "to": "2021-09-15"
+      },
+      {
+        "from": "2021-10-01",
+        "person": "zuzanna-l",
+        "project": "quath",
+        "role": "student",
+        "to": "2023-05-31"
+      },
+      {
+        "from": "2023-01-01",
+        "person": "anish-r",
+        "project": "quath",
+        "role": "working_team",
+        "to": "2023-05-31"
+      }
+    ],
+    "title": "Quantitative description of thermal and hot carriers contribution in liquid phase plasmonic catalysis"
   }
 ]

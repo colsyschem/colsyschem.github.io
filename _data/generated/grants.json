@@ -24,6 +24,19 @@
     "start": "2026-03-01"
   },
   {
+    "acknowledgement_text": "Proyecto financiado por MCIN/AEI/10.13039/501100011033",
+    "agency": "Agencia Estatal de Investigacion",
+    "end": "2023-05-31",
+    "funder_id": "501100011033",
+    "id": "pid2019-111772rb-i00",
+    "programme": "Prog. Est. Orientada a retos sociales, Modalidad B",
+    "projects": [
+      "quath"
+    ],
+    "reference": "PID2019-111772RB-I00",
+    "start": "2020-06-01"
+  },
+  {
     "acknowledgement_text": "Proyecto financiado por MCIN/AEI/10.13039/501100011033/ y por FEDER Una manera de hacer Europa.",
     "agency": "Agencia Estatal de Investigacion",
     "end": "2026-08-31",
