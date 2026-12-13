@@ -1,5 +1,18 @@
 [
   {
+    "acknowledgement_text": "The Department of Science, Universities and Innovation of the Basque Government",
+    "agency": "Basque Government",
+    "end": "2029-12-31",
+    "funder_id": "501100003086",
+    "id": "it1904-26",
+    "programme": "Grupos Consolidados",
+    "projects": [
+      "q-nanofotonika"
+    ],
+    "reference": "IT1904-26",
+    "start": "2026-01-01"
+  },
+  {
     "agency": "Basque Government",
     "end": "2028-12-31",
     "funder_id": "501100003086",

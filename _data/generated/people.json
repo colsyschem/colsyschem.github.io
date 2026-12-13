@@ -59,7 +59,8 @@
     "projects": [
       "algo",
       "nanofab-t",
-      "prest"
+      "prest",
+      "q-nanofotonika"
     ],
     "since": "2023-05-01",
     "stage": "technologist",
@@ -84,7 +85,8 @@
     "name": "Ane Escobar",
     "orcid": "0000-0002-9765-9404",
     "projects": [
-      "algo"
+      "algo",
+      "q-nanofotonika"
     ],
     "since": "2026-12-01",
     "stage": "postdoc",
@@ -217,7 +219,8 @@
       "algo",
       "nanofab-d",
       "nanofab-t",
-      "prest"
+      "prest",
+      "q-nanofotonika"
     ],
     "since": "2023-06-01",
     "stage": "postdoc",
@@ -244,6 +247,7 @@
       "nanofab-d",
       "nanofab-t",
       "prest",
+      "q-nanofotonika",
       "quath"
     ],
     "since": "2017-09-01",
