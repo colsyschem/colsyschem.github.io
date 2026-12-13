@@ -4,7 +4,7 @@
     "end": "2026-12-31",
     "funder_id": "501100003086",
     "id": "2026-000411",
-    "programme": "IKUR Programme",
+    "programme": "NanoNeuro",
     "projects": [
       "nanoneuro"
     ],
@@ -33,7 +33,7 @@
     "id": "nanofab-d",
     "programme": "IKUR–HPC&AI 2027–2028",
     "projects": [
-      "nanofab-d"
+      "nanofab-t"
     ],
     "reference": "HPCAI21",
     "start": "2027-01-01",
@@ -103,7 +103,8 @@
     "programme": "Proyectos de Generación de Conocimiento 2025 Investigación No Orientada B",
     "projects": [
       "algo",
-      "nanofab-t"
+      "nanofab-t",
+      "nanoneuro"
     ],
     "reference": "PID2025-172468NB-I00",
     "start": "2026-09-01",

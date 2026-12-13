@@ -2,14 +2,14 @@
   "edges": [
     {
       "projects": [
-        "nanofab-d"
+        "nanofab-t"
       ],
       "source": "bcam",
       "target": "ehu"
     },
     {
       "projects": [
-        "nanofab-d"
+        "nanofab-t"
       ],
       "source": "bcam",
       "target": "nanogune"
@@ -23,7 +23,7 @@
     },
     {
       "projects": [
-        "nanofab-d"
+        "nanofab-t"
       ],
       "source": "ehu",
       "target": "nanogune"

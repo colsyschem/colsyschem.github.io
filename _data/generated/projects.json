@@ -82,15 +82,18 @@
         "to": null
       }
     ],
-    "title": "ALGOrithm-driven Nanoparticle Engineering for Thermoplasmonic Applications"
+    "title": "Algorithm-driven Nanoparticle Engineering for Thermoplasmonic Applications"
   },
   {
-    "acronym": "NanoFAB-design",
-    "end": "2028-12-31",
+    "acronym": "NanoFAB",
+    "end": "2028-02-28",
     "grants": [
-      "nanofab-d"
+      "nanofab-d",
+      "pdc2025-166721-i00",
+      "pid2025-172468nb-i00",
+      "prep2022-000249"
     ],
-    "id": "nanofab-d",
+    "id": "nanofab-t",
     "partner_orgs": [
       "bcam",
       "ehu",
@@ -98,42 +101,9 @@
     ],
     "patents": [],
     "publications": [],
-    "start": "2027-01-01",
-    "status": "planned",
-    "summary": "The present project aims to address the remaining gap in the design of device-scale\nnanomaterials, which depends on the intuition of experienced researchers. We will develop an online tool for the inverse design of plasmonic chips assembled from nanoparticle building blocks for biosensors that use surface-enhanced Raman spectroscopy (SERS) to detect biomarkers in whole-blood samples.",
-    "team": [
-      {
-        "from": "2027-01-01",
-        "person": "luis-m",
-        "project": "nanofab-d",
-        "role": "working_team",
-        "to": null
-      },
-      {
-        "from": "2027-01-01",
-        "person": "marek-g",
-        "project": "nanofab-d",
-        "role": "pi",
-        "to": null
-      }
-    ],
-    "title": "Nanomaterials Fabrication: web-based platform for inverse design of SERS-based biosensors"
-  },
-  {
-    "acronym": "NanoFAB-tech",
-    "end": "2028-02-28",
-    "grants": [
-      "pdc2025-166721-i00",
-      "pid2025-172468nb-i00",
-      "prep2022-000249"
-    ],
-    "id": "nanofab-t",
-    "partner_orgs": [],
-    "patents": [],
-    "publications": [],
     "start": "2026-03-01",
     "status": "active",
-    "summary": "The NanoFab project addresses a critical gap in nanoparticles-based nanotechnogies: the poor batch-to-batch consistency and limited scalability of methods for metallic nanoparticles of anisotropic shape of relevance in health, catalysis, deep-tech photonics devices and computation. The central aim of the NanoFAB Technology is to establish an AI-aided self-driven platform for the synthesis of metallic nanocrystals with enhanced plasmonic performance.\nhe NanoFab Technology will accelerate development cycles by drastically reducing the time from initial concept to validated material, enhance reproducibility and scalability through standardised protocols and minimised human error, and generate high-quality experimental data to train predictive models.",
+    "summary": "The NanoFAB Technology delivers a portfolio of assests related to the self-driving laboratory for bottom-up nanofabrication. The NanoFab Technology will accelerate development cycles by reducing the time from initial concept to validated device, enhance reproducibility and scalability through standardised protocols and minimised human error, and generate high-quality experimental data.",
     "team": [
       {
         "from": "2026-03-01",
@@ -192,7 +162,7 @@
         "to": null
       }
     ],
-    "title": "Self-driving laboratory for NANOmaterials FABrication",
+    "title": "Self-driving laboratory for nanomaterials fabrication",
     "url": "https://nanofab-analytics.es/"
   },
   {
@@ -200,7 +170,8 @@
     "end": null,
     "grants": [
       "2026-000411",
-      "nanoneuro-nb9-2027-28"
+      "nanoneuro-nb9-2027-28",
+      "pid2025-172468nb-i00"
     ],
     "id": "nanoneuro",
     "partner_orgs": [],
