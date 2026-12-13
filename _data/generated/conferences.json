@@ -1,19 +1,29 @@
 [
   {
-    "city": "San Sebastian",
+    "city": "Donostia",
     "contributions": [
       {
-        "conference": "mira-2026",
+        "conference": "mira-international-conference-on-microrobotics-for-real-worl-2026",
+        "date": "2026-10-14",
+        "person": "ana-s",
+        "project": "algo",
+        "title": "Tailoring gold bipyramids for photothermal applications",
+        "type": "poster"
+      },
+      {
+        "conference": "mira-international-conference-on-microrobotics-for-real-worl-2026",
         "date": "2026-10-14",
         "person": "marek-g",
-        "title": "Title",
+        "project": "algo",
+        "title": "Membrane-targeted nanoparticles for neuronal photo-modulation",
         "type": "talk"
       }
     ],
     "country": "ES",
     "end": "2026-10-16",
-    "id": "mira-2026",
-    "name": "MIRA",
-    "start": "2026-10-14"
+    "id": "mira-international-conference-on-microrobotics-for-real-worl-2026",
+    "name": "MIRA-International Conference on Microrobotics for Real-World Medical Applications",
+    "start": "2026-10-14",
+    "url": "https://www.nanogune.eu/en/mira2026"
   }
 ]
