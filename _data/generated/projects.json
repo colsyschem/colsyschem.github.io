@@ -297,6 +297,13 @@
         "project": "prest",
         "role": "working_team",
         "to": "2026-08-31"
+      },
+      {
+        "from": "2026-07-20",
+        "person": "ola-p",
+        "project": "prest",
+        "role": "working_team",
+        "to": "2026-08-31"
       }
     ],
     "title": "Data-driven Approach for Accelerating Pulsed Plasmonic Catalysis"

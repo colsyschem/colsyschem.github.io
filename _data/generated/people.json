@@ -1,5 +1,6 @@
 [
   {
+    "alumni_note": "Predoctoral Researcher",
     "id": "aadesh-n",
     "name": "Aadesh Mohan Naik",
     "orcid": "0009-0007-5722-8259",
@@ -59,9 +60,11 @@
     ],
     "since": "2023-05-01",
     "stage": "technologist",
-    "status": "current"
+    "status": "current",
+    "title": "Technologist"
   },
   {
+    "alumni_note": "Formacion Profesional",
     "id": "ander-e",
     "name": "Ander Enciso Peluaga",
     "projects": [
@@ -100,7 +103,7 @@
     "until": "2025-01-12"
   },
   {
-    "alumni_note": "Zubiri Monteo",
+    "alumni_note": "Formacion profesional",
     "id": "artem-k",
     "name": "Artem Kulytskyy",
     "projects": [
@@ -123,7 +126,7 @@
     "until": "2022-12-30"
   },
   {
-    "alumni_note": "TFM, UPV/EHU - Donostia",
+    "alumni_note": "TFM",
     "id": "emilie-d",
     "name": "Emilie Dupont",
     "projects": [],
@@ -133,7 +136,7 @@
     "until": "2020-10-07"
   },
   {
-    "alumni_note": "TFM, UPV/EHU - Donostia",
+    "alumni_note": "TFM",
     "id": "gaizka-o",
     "name": "Gaizka Otegi Lopez",
     "projects": [],
@@ -143,6 +146,7 @@
     "until": "2023-09-13"
   },
   {
+    "alumni_note": "Formacion profesional",
     "id": "imanol-a",
     "name": "Imanol Artetxe",
     "projects": [
@@ -207,7 +211,8 @@
     ],
     "since": "2023-06-01",
     "stage": "postdoc",
-    "status": "current"
+    "status": "current",
+    "title": "IKUR researcher"
   },
   {
     "alumni_note": "Wroclaw University of Technology and Science",
@@ -247,6 +252,17 @@
     "until": "2023-03-31"
   },
   {
+    "alumni_note": "Postdoctoral researcher",
+    "id": "matte-m",
+    "name": "Matteo Menniti",
+    "orcid": "0000-0001-6041-0608",
+    "projects": [],
+    "since": "2025-08-01",
+    "stage": "postdoc",
+    "status": "past",
+    "until": "2025-12-31"
+  },
+  {
     "alumni_note": "PhD, University of Warsaw",
     "id": "natalia-k",
     "name": "Natalia Koltus",
@@ -268,6 +284,17 @@
     "stage": "phd_candidate",
     "status": "past",
     "until": "2021-12-06"
+  },
+  {
+    "id": "ola-p",
+    "name": "Aleksandra Pasek",
+    "projects": [
+      "prest"
+    ],
+    "since": "2026-07-20",
+    "stage": "visiting",
+    "status": "past",
+    "until": "2026-09-20"
   },
   {
     "alumni_note": "TFG, UPV/EHU - Donostia",
@@ -315,6 +342,7 @@
     "until": "2022-08-10"
   },
   {
+    "alumni_note": "Predoctoral researcher",
     "id": "zuzanna-l",
     "name": "Zuzanna Lawera",
     "orcid": "0000-0003-4571-8457",
