@@ -1,5 +1,6 @@
 [
   {
+    "acknowledgement_text": "The Department of Science, Universities and Innovation of the Basque Government",
     "agency": "Basque Government",
     "end": "2026-12-31",
     "funder_id": "501100003086",
@@ -27,6 +28,7 @@
     "type": "group"
   },
   {
+    "acknowledgement_text": "The Department of Science, Universities and Innovation of the Basque Government",
     "agency": "Basque Government",
     "end": "2028-12-31",
     "funder_id": "501100003086",
@@ -40,6 +42,7 @@
     "type": "project"
   },
   {
+    "acknowledgement_text": "The Department of Science, Universities and Innovation of the Basque Government",
     "agency": "Basque Government",
     "end": "2028-12-31",
     "funder_id": "501100003086",
@@ -59,7 +62,6 @@
     "id": "pdc2025-166721-i00",
     "programme": "Prueba de Concepto 2025",
     "projects": [
-      "algo",
       "nanofab-t"
     ],
     "reference": "PDC2025-166721-I00",
@@ -67,7 +69,7 @@
     "type": "project"
   },
   {
-    "acknowledgement_text": "Proyecto financiado por MCIN/AEI/10.13039/501100011033",
+    "acknowledgement_text": "Funded by MCIN/AEI/10.13039/501100011033",
     "agency": "Agencia Estatal de Investigacion",
     "end": "2023-05-31",
     "funder_id": "501100011033",
@@ -81,13 +83,14 @@
     "type": "project"
   },
   {
-    "acknowledgement_text": "Proyecto financiado por MCIN/AEI/10.13039/501100011033/ y por FEDER Una manera de hacer Europa.",
+    "acknowledgement_text": "Funded by MCIN/AEI/10.13039/501100011033/ y and FEDER.",
     "agency": "Agencia Estatal de Investigacion",
     "end": "2026-08-31",
     "funder_id": "501100011033",
     "id": "pid2022-141017ob-i00",
     "programme": "Proyectos de Generación de Conocimiento 2022 Investigación No Orientada B",
     "projects": [
+      "nanofab-t",
       "prest"
     ],
     "reference": "PID2022-141017OB-I00",
@@ -95,7 +98,7 @@
     "type": "project"
   },
   {
-    "acknowledgement_text": "Proyecto PID2025-172468NB-I00 financiado por MICIU/AEI/10.13039/501100011033",
+    "acknowledgement_text": "Funded by MICIU/AEI/10.13039/501100011033",
     "agency": "Agencia Estatal de Investigacion",
     "end": "2029-08-31",
     "funder_id": "501100011033",
@@ -111,7 +114,7 @@
     "type": "project"
   },
   {
-    "acknowledgement_text": "financiado por MCIU/AEI/10.13039/501100011033/ y por el FSE+",
+    "acknowledgement_text": "Funded by MCIU/AEI/10.13039/501100011033 and FSE+",
     "agency": "Agencia Estatal de Investigacion",
     "end": "2028-02-29",
     "funder_id": "501100011033",

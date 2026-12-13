@@ -3,7 +3,6 @@
     "acronym": "ALGO",
     "end": "2029-08-31",
     "grants": [
-      "pdc2025-166721-i00",
       "pid2025-172468nb-i00",
       "prep2022-000249"
     ],
@@ -85,11 +84,12 @@
     "title": "Algorithm-driven Nanoparticle Engineering for Thermoplasmonic Applications"
   },
   {
-    "acronym": "NanoFAB",
+    "acronym": "NanoFAB-tech",
     "end": "2028-02-28",
     "grants": [
       "nanofab-d",
       "pdc2025-166721-i00",
+      "pid2022-141017ob-i00",
       "pid2025-172468nb-i00",
       "prep2022-000249"
     ],
