@@ -1,5 +1,18 @@
 [
   {
+    "agency": "Basque Government",
+    "end": "2026-12-31",
+    "funder_id": "501100003086",
+    "id": "2026-000411",
+    "programme": "IKUR Programme",
+    "projects": [
+      "nanoneuro"
+    ],
+    "reference": "2026-000411",
+    "start": "2026-01-01",
+    "type": "project"
+  },
+  {
     "acknowledgement_text": "The Department of Science, Universities and Innovation of the Basque Government",
     "agency": "Basque Government",
     "end": "2029-12-31",
@@ -10,7 +23,8 @@
       "q-nanofotonika"
     ],
     "reference": "IT1904-26",
-    "start": "2026-01-01"
+    "start": "2026-01-01",
+    "type": "group"
   },
   {
     "agency": "Basque Government",
@@ -22,7 +36,21 @@
       "nanofab-d"
     ],
     "reference": "HPCAI21",
-    "start": "2027-01-01"
+    "start": "2027-01-01",
+    "type": "project"
+  },
+  {
+    "agency": "Basque Government",
+    "end": "2028-12-31",
+    "funder_id": "501100003086",
+    "id": "nanoneuro-nb9-2027-28",
+    "programme": "IKUR-Neurobioscience 2027-2028",
+    "projects": [
+      "nanoneuro"
+    ],
+    "reference": "NanoNeuro-NB9-2027-28",
+    "start": "2027-01-01",
+    "type": "project"
   },
   {
     "agency": "Agencia Estatal de Investigacion",
@@ -31,10 +59,12 @@
     "id": "pdc2025-166721-i00",
     "programme": "Prueba de Concepto 2025",
     "projects": [
+      "algo",
       "nanofab-t"
     ],
     "reference": "PDC2025-166721-I00",
-    "start": "2026-03-01"
+    "start": "2026-03-01",
+    "type": "project"
   },
   {
     "acknowledgement_text": "Proyecto financiado por MCIN/AEI/10.13039/501100011033",
@@ -47,7 +77,8 @@
       "quath"
     ],
     "reference": "PID2019-111772RB-I00",
-    "start": "2020-06-01"
+    "start": "2020-06-01",
+    "type": "project"
   },
   {
     "acknowledgement_text": "Proyecto financiado por MCIN/AEI/10.13039/501100011033/ y por FEDER Una manera de hacer Europa.",
@@ -60,7 +91,8 @@
       "prest"
     ],
     "reference": "PID2022-141017OB-I00",
-    "start": "2023-09-01"
+    "start": "2023-09-01",
+    "type": "project"
   },
   {
     "acknowledgement_text": "Proyecto PID2025-172468NB-I00 financiado por MICIU/AEI/10.13039/501100011033",
@@ -70,9 +102,28 @@
     "id": "pid2025-172468nb-i00",
     "programme": "Proyectos de Generación de Conocimiento 2025 Investigación No Orientada B",
     "projects": [
-      "algo"
+      "algo",
+      "nanofab-t"
     ],
     "reference": "PID2025-172468NB-I00",
-    "start": "2026-09-01"
+    "start": "2026-09-01",
+    "type": "project"
+  },
+  {
+    "acknowledgement_text": "financiado por MCIU/AEI/10.13039/501100011033/ y por el FSE+",
+    "agency": "Agencia Estatal de Investigacion",
+    "end": "2028-02-29",
+    "funder_id": "501100011033",
+    "holder": "aadesh-n",
+    "id": "prep2022-000249",
+    "parent_grant": "pid2022-141017ob-i00",
+    "projects": [
+      "algo",
+      "nanofab-t",
+      "prest"
+    ],
+    "reference": "PREP2022-000249",
+    "start": "2024-03-01",
+    "type": "contract"
   }
 ]

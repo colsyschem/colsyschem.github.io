@@ -3,7 +3,9 @@
     "acronym": "ALGO",
     "end": "2029-08-31",
     "grants": [
-      "pid2025-172468nb-i00"
+      "pdc2025-166721-i00",
+      "pid2025-172468nb-i00",
+      "prep2022-000249"
     ],
     "id": "algo",
     "partner_orgs": [
@@ -121,7 +123,9 @@
     "acronym": "NanoFAB-tech",
     "end": "2028-02-28",
     "grants": [
-      "pdc2025-166721-i00"
+      "pdc2025-166721-i00",
+      "pid2025-172468nb-i00",
+      "prep2022-000249"
     ],
     "id": "nanofab-t",
     "partner_orgs": [],
@@ -192,10 +196,28 @@
     "url": "https://nanofab-analytics.es/"
   },
   {
+    "acronym": "NanoNeuro",
+    "end": null,
+    "grants": [
+      "2026-000411",
+      "nanoneuro-nb9-2027-28"
+    ],
+    "id": "nanoneuro",
+    "partner_orgs": [],
+    "patents": [],
+    "publications": [],
+    "start": "2022-07-01",
+    "status": "active",
+    "summary": "The long-term goal of the nanoneuro initiative is to develop new nanomaterials and singular characterization techniques with potential to answer relevant questions in the field of neuroscience and to set bases for clinically-relevant technologies.",
+    "team": [],
+    "title": "Towards neuromodulation technologies to treat neuronal damage using nanomaterials"
+  },
+  {
     "acronym": "PREST",
     "end": "2026-08-31",
     "grants": [
-      "pid2022-141017ob-i00"
+      "pid2022-141017ob-i00",
+      "prep2022-000249"
     ],
     "id": "prest",
     "partner_orgs": [
