@@ -1,11 +1,25 @@
 [
   {
+    "filing_date": "2024-07-19",
+    "grants": [],
+    "id": "zot-eaxdfq47",
+    "inventors": [
+      "marek-g",
+      "stefan-m"
+    ],
+    "numbers": [
+      "EP4751309A1",
+      "EP24745956.3A"
+    ],
+    "status": "granted",
+    "title": "Flow cells for liquid-phase transmission electron microscopy and methods"
+  },
+  {
     "filing_date": "2021-07-05",
     "grants": [],
     "id": "zot-hvx2t5tt",
     "inventors": [
-      "marek-g",
-      "maria-s"
+      "marek-g"
     ],
     "numbers": [
       "WO2022003201A1",
@@ -32,8 +46,7 @@
     "grants": [],
     "id": "zot-qiwlyhiy",
     "inventors": [
-      "marek-g",
-      "maria-s"
+      "marek-g"
     ],
     "numbers": [
       "WO2021250135A1",

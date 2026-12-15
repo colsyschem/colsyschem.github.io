@@ -3,13 +3,24 @@
     "city": "Donostia",
     "contributions": [
       {
-        "conference": "mira-international-conference-on-microrobotics-for-real-worl-2026",
+        "conference": "ira-international-conference-on-microrobotics-for-real-world-2026",
         "date": "2026-10-14",
         "person": "ana-s",
         "project": "algo",
         "title": "Tailoring gold bipyramids for photothermal applications",
         "type": "poster"
-      },
+      }
+    ],
+    "country": "ES",
+    "end": "2026-10-16",
+    "id": "ira-international-conference-on-microrobotics-for-real-world-2026",
+    "name": "IRA-International Conference on Microrobotics for Real-World Medical Applications",
+    "start": "2026-10-14",
+    "url": "https://www.nanogune.eu/en/mira2026"
+  },
+  {
+    "city": "Donostia",
+    "contributions": [
       {
         "conference": "mira-international-conference-on-microrobotics-for-real-worl-2026",
         "date": "2026-10-14",

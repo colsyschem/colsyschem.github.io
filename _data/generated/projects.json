@@ -12,7 +12,9 @@
       "ruder-b"
     ],
     "patents": [],
-    "publications": [],
+    "publications": [
+      "zot-gswlzmpu"
+    ],
     "start": "2026-09-01",
     "status": "active",
     "summary": "The primary goal of the ALGO project is to develop an integrated self-driving workflow for fabricating advanced nanomaterials within a closed-loop experimentation framework. The research addresses key challenges in accelerating nanomaterial discovery by combining algorithm-driven computational design, autonomous synthesis, and performance evaluation under application-relevant conditions. The project targets two high-impact areas: pulsed plasmonic catalysis for cofactor molecule regeneration and neuronal photomodulation in vitro, both powered by the photothermal effect produced by programmed light interacting with precisely engineered anisotropic gold nanoparticles. These areas show how algorithm-driven approaches can unlock new functionalities and overcome the limitations of traditional human-centric experimentation.",
@@ -100,7 +102,9 @@
       "nanogune"
     ],
     "patents": [],
-    "publications": [],
+    "publications": [
+      "zot-gswlzmpu"
+    ],
     "start": "2026-03-01",
     "status": "active",
     "summary": "The NanoFAB Technology delivers a portfolio of assests related to the self-driving laboratory for bottom-up nanofabrication. The NanoFab Technology will accelerate development cycles by reducing the time from initial concept to validated device, enhance reproducibility and scalability through standardised protocols and minimised human error, and generate high-quality experimental data.",
@@ -176,7 +180,9 @@
     "id": "nanoneuro",
     "partner_orgs": [],
     "patents": [],
-    "publications": [],
+    "publications": [
+      "zot-gswlzmpu"
+    ],
     "start": "2022-07-01",
     "status": "active",
     "summary": "The long-term goal of the nanoneuro initiative is to develop new nanomaterials and singular characterization techniques with potential to answer relevant questions in the field of neuroscience and to set bases for clinically-relevant technologies.",
@@ -356,7 +362,19 @@
       "wut"
     ],
     "patents": [],
-    "publications": [],
+    "publications": [
+      "zot-6pm5ebl4",
+      "zot-dq9z8lhh",
+      "zot-dvuajvq9",
+      "zot-e6hqejdi",
+      "zot-eljmguz5",
+      "zot-f8ubxysd",
+      "zot-fbaaxrg4",
+      "zot-is5wh9cs",
+      "zot-mh2ai487",
+      "zot-s8vxz6v9",
+      "zot-tt3w9mja"
+    ],
     "start": "2020-06-01",
     "status": "completed",
     "summary": "The proposed research focused on the qualitative disentanglement and control over the hot carriers and thermal contribution in plasmonic catalysis using state of-the-art colloidal anisotropic nanoparticles and conjugated polymers as universal molecular interface.",
