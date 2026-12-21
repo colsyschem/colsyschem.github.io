@@ -14,6 +14,17 @@
     "type": "project"
   },
   {
+    "agency": "Diputación Foral de Gipuzkoa",
+    "end": "2027-10-30",
+    "funder_id": "501100019124",
+    "id": "difersense",
+    "programme": "Gipuzkoa Advanced New Therapy Territory",
+    "projects": [],
+    "reference": "difersense",
+    "start": "2026-11-01",
+    "type": "project"
+  },
+  {
     "acknowledgement_text": "The Department of Science, Universities and Innovation of the Basque Government",
     "agency": "Basque Government",
     "end": "2029-12-31",
@@ -90,7 +101,6 @@
     "id": "pid2022-141017ob-i00",
     "programme": "Proyectos de Generación de Conocimiento 2022 Investigación No Orientada B",
     "projects": [
-      "nanofab-t",
       "prest"
     ],
     "reference": "PID2022-141017OB-I00",

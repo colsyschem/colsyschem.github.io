@@ -91,7 +91,6 @@
     "grants": [
       "nanofab-d",
       "pdc2025-166721-i00",
-      "pid2022-141017ob-i00",
       "pid2025-172468nb-i00",
       "prep2022-000249"
     ],
@@ -201,7 +200,11 @@
       "wut"
     ],
     "patents": [],
-    "publications": [],
+    "publications": [
+      "zot-42jb3akb",
+      "zot-eblhmjlr",
+      "zot-f54zfyiv"
+    ],
     "start": "2023-09-01",
     "status": "completed",
     "summary": "The PREST project aims at developing pulsed plasmonic catalysis under flow conditions to power chemical transformation. We propose to take advantage of currently available disruptive tools such as artificial intelligence and data science to go beyond the current state-of-the- art of plasmonic catalysis. The combination of new plasmonic constructs and artificial intelligence will not only accelerate the transition of new materials from the laboratory setting to the real-world application but will also contribute to the implementation of novel tools in the whole workflow in nanochemistry laboratory.",

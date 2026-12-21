@@ -263,14 +263,18 @@
       "Marek Grzelczak"
     ],
     "doi": "10.1021/acs.jpclett.4c00582",
-    "grants": [],
+    "grants": [
+      "pid2022-141017ob-i00"
+    ],
     "id": "zot-42jb3akb",
     "member_positions": [
       1,
       2,
       5
     ],
-    "projects": [],
+    "projects": [
+      "prest"
+    ],
     "title": "Quantifying Shape Transition in Anisotropic Plasmonic Nanoparticles through Geometric Inversion. Application to Gold Bipyramids",
     "type": "article",
     "venue": "The Journal of Physical Chemistry Letters",
@@ -1142,13 +1146,17 @@
       "Marek Grzelczak"
     ],
     "doi": "10.1021/acs.chemmater.4c00271",
-    "grants": [],
+    "grants": [
+      "pid2022-141017ob-i00"
+    ],
     "id": "zot-eblhmjlr",
     "member_positions": [
       1,
       2
     ],
-    "projects": [],
+    "projects": [
+      "prest"
+    ],
     "title": "Revisiting El-Sayed Synthesis: Bayesian Optimization for Revealing New Insights during the Growth of Gold Nanorods",
     "type": "article",
     "venue": "Chemistry of Materials",
@@ -1279,14 +1287,18 @@
       "Marek Grzelczak"
     ],
     "doi": "10.1021/jacs.4c06868",
-    "grants": [],
+    "grants": [
+      "pid2022-141017ob-i00"
+    ],
     "id": "zot-f54zfyiv",
     "member_positions": [
       1,
       2,
       3
     ],
-    "projects": [],
+    "projects": [
+      "prest"
+    ],
     "title": "Choreographing Oscillatory Hydrodynamics with DNA-Coated Gold Nanoparticles",
     "type": "article",
     "venue": "Journal of the American Chemical Society",
