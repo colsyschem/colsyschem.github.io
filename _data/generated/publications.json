@@ -119,12 +119,16 @@
     "authors_display": [
       "Marek Grzelczak"
     ],
-    "grants": [],
+    "grants": [
+      "pid2022-141017ob-i00"
+    ],
     "id": "zot-3cbvvfwh",
     "member_positions": [
       1
     ],
-    "projects": [],
+    "projects": [
+      "prest"
+    ],
     "title": "Nanomateriales. Inteligencia artificial, automatización y ciencia de datos para fabri cación sostenible de nanomateriales",
     "type": "book_chapter",
     "venue": "Libro Blanco de las Nanotecnologías III",
@@ -314,7 +318,9 @@
       "Marek Grzelczak"
     ],
     "doi": "10.1126/sciadv.adx2299",
-    "grants": [],
+    "grants": [
+      "pid2022-141017ob-i00"
+    ],
     "id": "zot-47jmw2j9",
     "member_positions": [
       1,
@@ -322,7 +328,9 @@
       3,
       4
     ],
-    "projects": [],
+    "projects": [
+      "prest"
+    ],
     "title": "Accelerated design of gold nanoparticles with enhanced plasmonic performance",
     "type": "article",
     "venue": "Science Advances",
@@ -336,12 +344,16 @@
       "Marek Grzelczak"
     ],
     "doi": "10.1021/acsnanoscienceau.5c00028",
-    "grants": [],
+    "grants": [
+      "pid2022-141017ob-i00"
+    ],
     "id": "zot-498k5dfx",
     "member_positions": [
       1
     ],
-    "projects": [],
+    "projects": [
+      "prest"
+    ],
     "title": "Why Nanoscience Needs Standardized Protocols─And How to Get There",
     "type": "article",
     "venue": "ACS Nanoscience Au",
@@ -749,13 +761,17 @@
       "Stefano A. Mezzasalma"
     ],
     "doi": "10.1103/718h-fn18",
-    "grants": [],
+    "grants": [
+      "pid2022-141017ob-i00"
+    ],
     "id": "zot-a7ywskna",
     "member_positions": [
       2,
       4
     ],
-    "projects": [],
+    "projects": [
+      "prest"
+    ],
     "title": "Geometro-optical depolarization manifold as an organizing principle for plasmonic transitions",
     "type": "article",
     "venue": "Physical Review A",
@@ -1396,13 +1412,17 @@
       "Marek Grzelczak"
     ],
     "doi": "10.1002/nap2.70167",
-    "grants": [],
+    "grants": [
+      "pid2022-141017ob-i00"
+    ],
     "id": "zot-fhxkilh9",
     "member_positions": [
       1,
       2
     ],
-    "projects": [],
+    "projects": [
+      "prest"
+    ],
     "title": "Controlling Nanoscale Heat With Optically Coupled Plasmonic Systems",
     "type": "article",
     "venue": "Nanophotonics",
@@ -1451,13 +1471,17 @@
       "Katarzyna Matczyszyn"
     ],
     "doi": "10.1002/smll.202404755",
-    "grants": [],
+    "grants": [
+      "pid2022-141017ob-i00"
+    ],
     "id": "zot-frvcgdt5",
     "member_positions": [
       1,
       4
     ],
-    "projects": [],
+    "projects": [
+      "prest"
+    ],
     "title": "Thermoplasmonic Effect Enables Indirect ON–OFF Control over the Z-E Isomerization of Azobenzene-Based Photoswitch",
     "type": "article",
     "venue": "Small",
@@ -2124,7 +2148,9 @@
       "Marek Grzelczak"
     ],
     "doi": "10.1002/adom.202501006",
-    "grants": [],
+    "grants": [
+      "pid2022-141017ob-i00"
+    ],
     "id": "zot-nxjfm2vq",
     "member_positions": [
       1,
@@ -2133,7 +2159,9 @@
       7,
       8
     ],
-    "projects": [],
+    "projects": [
+      "prest"
+    ],
     "title": "Size Effect on Photothermal Heating Ability of Gold Bipyramids",
     "type": "article",
     "venue": "Advanced Optical Materials",
@@ -2341,13 +2369,17 @@
       "Katarzyna Matczyszyn"
     ],
     "doi": "10.1002/chem.71716",
-    "grants": [],
+    "grants": [
+      "pid2022-141017ob-i00"
+    ],
     "id": "zot-qylbrrd8",
     "member_positions": [
       1,
       2
     ],
-    "projects": [],
+    "projects": [
+      "prest"
+    ],
     "title": "Aspect Ratio of Gold Nanorods Indirectly Modulates the Performance of Plasmonic-Photochromic Fibers: A Spectroscopic Study",
     "type": "article",
     "venue": "Chemistry – A European Journal",
@@ -3221,13 +3253,17 @@
       "Marek Grzelczak"
     ],
     "doi": "10.1002/smll.202407735",
-    "grants": [],
+    "grants": [
+      "pid2022-141017ob-i00"
+    ],
     "id": "zot-xg55edgh",
     "member_positions": [
       1,
       2
     ],
-    "projects": [],
+    "projects": [
+      "prest"
+    ],
     "title": "Expanding Chemical Space in the Synthesis of Gold Bipyramids",
     "type": "article",
     "venue": "Small",
