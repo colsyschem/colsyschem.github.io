@@ -35,11 +35,11 @@ disqus:
 
 # if you don't have any of social below, comment the line
 # facebook: myfacebook
-twitter: MarekGrzelczak
+# twitter: MarekGrzelczak   # MG: Twitter icon removed (link no longer works)
 # google: mygoogle
 # instagram: myinstagram
 # pinterest: mypinterest
-# linkedin: mylinkedin
+linkedin: marek-grzelczak-65387961
 # youtube: myyoutube
 # spotify: myspotify
 github: colsyschem
@@ -63,7 +63,7 @@ authors:
 # do you want a larger site? change the option below
 # options: [normal, large] | default: normal
 # normal = 560px / large = 810px
-width: normal
+width: large   # MG: was normal (560px); large = 810px so the home menu fits on one line
 
 # if you don't need pagination, comment the *paginate* configs below
 # paginate: 5
